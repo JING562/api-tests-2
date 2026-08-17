@@ -1,0 +1,16 @@
+{
+  "name": "playwright-api-testing",
+  "version": "1.0.0",
+  "description": "Basic Playwright API Testing Template",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "eslint": "^10.8.1"
+  },
+  "dependencies": {
+    "ESLint": "npm:eslint@^10.8.1"
+  }
+}
